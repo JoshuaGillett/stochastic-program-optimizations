@@ -1,0 +1,20 @@
+# Material that is not part of the published repository
+/_archive/
+# Lean / Lake build outputs
+.lake/
+# Python
+__pycache__/
+*.pyc
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
